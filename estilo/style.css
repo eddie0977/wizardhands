@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff8f6;
+    color: #444;
+}
+
+
+/* NAVBAR */
+.custom-navbar {
+    background-color: #f49db4;
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo-text {
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffe7ef !important;
+}
+
+
+/* HERO */
+.hero-section {
+    padding: 150px 0 100px;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #d96a92;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    background-color: #f49db4;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #de7d9a;
+    color: white;
+}
+
+.hero-image {
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* GENERAL */
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #c86b91;
+    font-weight: 700;
+}
+
+
+/* CARDS */
+.custom-card {
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.custom-card:hover {
+    transform: translateY(-8px);
+}
+
+.custom-card h3 {
+    font-size: 2rem;
+    color: #d96a92;
+    font-weight: 700;
+}
+
+.custom-card p {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+
+/* STITCH CARDS */
+.stitch-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.stitch-card:hover {
+    transform: scale(1.03);
+}
+
+.stitch-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.stitch-card h5 {
+    color: #d96a92;
+    font-weight: 600;
+}
+
+
+/* VIDEOS */
+.video-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.video-box h4 {
+    margin-bottom: 15px;
+    color: #d96a92;
+    font-weight: 600;
+}
+
+.tutorial-video {
+    width: 100%;
+    border-radius: 15px;
+}
+
+
+/* CONSEJOS */
+.tips-section {
+    background-color: #fff0f5;
+}
+
+.tip-box {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.tip-box:hover {
+    transform: translateY(-8px);
+}
+
+.tip-box i {
+    font-size: 3rem;
+    color: #d96a92;
+    margin-bottom: 15px;
+}
+
+.tip-box p {
+    font-weight: 500;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: #d9b3c7;
+    padding: 50px 0;
+    color: white;
+}
+
+.footer-logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.social-icons i {
+    font-size: 1.8rem;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    transform: scale(1.2);
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+
+/* RESPONSIVE */
+@media(max-width: 991px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+
+}
+
+
+@media(max-width: 576px) {
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+}
+
+.social-icons a{
+    color: hsl(334, 100%, 99%);
+    text-decoration: none;
+}
+
+.stitch-card img{
+    cursor: pointer;
+    transition: .3s;
+}
+
+.stitch-card img:hover{
+    transform: scale(1.05);
+}

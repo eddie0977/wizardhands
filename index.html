@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crochet Wizard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="estilo/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand logo-text" href="#">Crochet Wizard - Diego Vasquez</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#abreviaturas">Abreviaturas</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#puntos">Puntos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#videos">Tutoriales</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#consejos">Consejos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero-section" id="inicio">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1>Aprende crochet paso a paso </h1>
+
+                    <p>
+                        Tutoriales y consejos enfocados en la creación de amigurumis para principiantes y amantes del
+                        crochet.
+                    </p>
+
+                    <a href="#videos" class="btn hero-btn">
+                        Ver tutoriales
+                    </a>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="img/hero.png" alt="Crochet" class="img-fluid hero-image">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ABREVIATURAS -->
+    <section class="section-padding" id="abreviaturas">
+        <div class="container">
+
+            <h2 class="section-title">Abreviaturas más utilizadas</h2>
+
+            <div class="row g-4 mt-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Am</h3>
+                            <p>Anillo mágico</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Cad</h3>
+                            <p>Cadena</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Pb</h3>
+                            <p>Punto bajo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Pa</h3>
+                            <p>Punto alto</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Aum</h3>
+                            <p>Aumento</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Dism</h3>
+                            <p>Disminución</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card custom-card text-center h-100">
+                        <div class="card-body">
+                            <h3>Pd</h3>
+                            <p>Punto deslizado</p>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PUNTOS BASICOS -->
+    <section class="section-padding bg-light" id="puntos">
+        <div class="container">
+
+            <h2 class="section-title">Puntos básicos</h2>
+
+            <div class="row g-4 mt-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/am.jpg" class="card-img-top" alt="Anillo mágico" data-bs-toggle="modal"
+                            data-bs-target="#modalAM">
+
+                        <div class="card-body text-center">
+                            <h5>Anillo mágico</h5>
+                            <p>es una base que ayuda a tejer en espiral.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/cad.jpg" class="card-img-top" alt="Punto cadena" data-bs-toggle="modal"
+                            data-bs-target="#modalCad">
+
+                        <div class="card-body text-center">
+                            <h5>Punto cadena</h5>
+                            <p>Es la base de muchos proyectos crochet.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/pb.jpg" class="card-img-top" alt="Punto bajo" data-bs-toggle="modal"
+                            data-bs-target="#modalPB">
+                        <div class="card-body text-center">
+                            <h5>Punto bajo</h5>
+                            <p>Uno de los puntos más utilizados.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/dism.jpg" class="card-img-top" alt="Disminución" data-bs-toggle="modal"
+                            data-bs-target="#modalDism">
+
+                        <div class="card-body text-center">
+                            <h5>Disminución</h5>
+                            <p>Ideal para ir cerrando el tejido.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/pa.jpg" class="card-img-top" alt="Punto alto" data-bs-toggle="modal"
+                            data-bs-target="#modalPA">
+
+                        <div class="card-body text-center">
+                            <h5>Punto alto</h5>
+                            <p>Punto clásico y elegante para tejidos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/aum.jpg" class="card-img-top" alt="Aumento" data-bs-toggle="modal"
+                            data-bs-target="#modalAum">
+                        <div class="card-body text-center">
+                            <h5>Aumento</h5>
+                            <p>hacer dos puntos juntos para ampliar el tejido.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card stitch-card h-100">
+                        <img src="img/pd.jpg" class="card-img-top" alt="Punto deslizado" data-bs-toggle="modal"
+                            data-bs-target="#modalPD">
+
+                        <div class="card-body text-center">
+                            <h5>Punto deslizado</h5>
+                            <p>Muy importante para terminar el tejido.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- VIDEOS -->
+    <section class="section-padding" id="videos">
+        <div class="container">
+
+            <h2 class="section-title">Tutoriales en video</h2>
+
+            <div class="row g-4 mt-4">
+
+                <!-- VIDEO 1 -->
+                <div class="col-lg-6">
+                    <div class="video-box">
+
+                        <h4>Cómo hacer puntos básicos</h4>
+
+                        <iframe class="tutorial-video" width="100%" height="315"
+                            src="https://www.youtube.com/embed/ajVA6DeSVYw" title="Cómo hacer puntos básicos"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+                </div>
+
+                <!-- VIDEO 2 -->
+                <div class="col-lg-6">
+                    <div class="video-box">
+
+                        <h4>Cómo tejer una abejita 🐝</h4>
+
+                        <iframe class="tutorial-video" width="100%" height="315"
+                            src="https://www.youtube.com/embed/eFhaxIeyZno" title="Cómo tejer una abejita"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONSEJOS -->
+    <section class="section-padding tips-section" id="consejos">
+        <div class="container">
+
+            <h2 class="section-title">Consejos útiles</h2>
+
+            <div class="row text-center mt-5 g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tip-box">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <p>Cuenta siempre tus puntos.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tip-box">
+                        <i class="bi bi-heart-fill"></i>
+                        <p>Mantén una tensión uniforme.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tip-box">
+                        <i class="bi bi-stars"></i>
+                        <p>Usa el gancho adecuado.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tip-box">
+                        <i class="bi bi-tag-fill"></i>
+                        <p>Usa marcador de vueltas.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container text-center">
+            <h3 class="footer-logo">Crochet Wizard</h3>
+
+            <p>
+                La magia de transformar hilos, en obras de arte.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="https://www.instagram.com/wool_wizards_sv?igsh=MXgwd2I4YmtqMTE0dQ==" target="_blank">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/share/18pYZUqNGb/" target="_blank">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 Crochet Wizard - Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalAM" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Anillo mágico</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/am.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="modalCad" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Punto cadena</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/cad.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="modalPB" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Punto bajo</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/pb.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="modalDism" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Disminución</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/dism.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="modalPA" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Punto alto</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/pa.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="modalAum" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Aumento</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/aum.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="modalPD" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Punto deslizado</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img src="img/pd.jpg"
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
